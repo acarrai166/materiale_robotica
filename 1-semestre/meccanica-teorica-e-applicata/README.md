@@ -1,0 +1,1 @@
+# Corso di Meccanica Teorica e Applicata svolto nell' Anno 2026/2027
