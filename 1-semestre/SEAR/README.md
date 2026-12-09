@@ -1,0 +1,1 @@
+# Materiale del corso di Sistemi Elettronici per Automazione e Robotica, con aggiunta del materiale sui seminari della Functional Safety svolto nell' anno accademico 2026/2027

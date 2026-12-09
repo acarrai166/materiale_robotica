@@ -1,0 +1,1 @@
+# L'esame prevede la possibilita' di  portare formulari ed esami svolti che possono essere consultati durante l'esame, questi sono i formulari che ho utilizzato, il primo fatto da me personalemente mentre il secondo come raccolta di leggi notevoli di distrubuzioni
